@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(sleep:*)",
+      "WebFetch(domain:olive-parse-05506679.figma.site)",
+      "Bash(grep:*)",
+      "Bash(python3:*)",
+      "Bash(curl:*)",
+      "Bash(echo:*)",
+      "Bash(del:*)",
+      "Bash(find:*)"
+    ]
+  }
+}
